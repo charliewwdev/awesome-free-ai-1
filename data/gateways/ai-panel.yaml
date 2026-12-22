@@ -1,0 +1,22 @@
+id: ai-panel
+name: ai-panel
+category: gateways
+url: https://github.com/ai-dashboad/ai-panel
+summary: Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: MIT
+  repo: https://github.com/ai-dashboad/ai-panel
+api:
+  openai_compatible: true
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-23'
+evidence:
+- url: https://github.com/ai-dashboad/ai-panel/blob/main/LICENSE
+  quote: "MIT License"
+  checked: '2026-12-23'
